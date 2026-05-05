@@ -1,0 +1,21 @@
+username,first_name,last_name,email,employee_id,designation,qualification,department
+rpatel, Rohan, Patel, rpatel@example.edu, EMP001, ASSISTANT_PROFESSOR, M.Tech, Computer Science
+asundar, Ananya, Sundar, asundar@example.edu, EMP002, ASSISTANT_PROFESSOR, M.Sc, Mathematics
+kverma, Karan, Verma, kverma@example.edu, EMP003, ASSOCIATE_PROFESSOR, Ph.D, Physics
+mlopez, Maria, Lopez, mlopez@example.edu, EMP004, PROFESSOR, Ph.D, Chemistry
+tnguyen, Thanh, Nguyen, tnguyen@example.edu, EMP005, ASSISTANT_PROFESSOR, M.Tech, Electronics
+szhang, Sun, Zhang, szhang@example.edu, EMP006, ASSISTANT_PROFESSOR, M.Tech, Computer Science
+ajanardhan, Aishwarya, Janardhan, ajanardhan@example.edu, EMP007, LAB_INCHARGE, M.Sc, Biology
+pbrown, Peter, Brown, pbrown@example.edu, EMP008, ASSOCIATE_PROFESSOR, Ph.D, Mechanical
+lgarcia, Luis, Garcia, lgarcia@example.edu, EMP009, PROFESSOR, Ph.D, Civil
+npatel, Nisha, Patel, npatel@example.edu, EMP010, ASSISTANT_PROFESSOR, M.Sc, Computer Science
+rsharma, Raj, Sharma, rsharma@example.edu, EMP011, ASSISTANT_PROFESSOR, M.Tech, Electronics
+msingh, Meera, Singh, msingh@example.edu, EMP012, ASSISTANT_PROFESSOR, M.Sc, Mathematics
+wkim, Won, Kim, wkim@example.edu, EMP013, ASSOCIATE_PROFESSOR, Ph.D, Physics
+bnguyen, Bao, Nguyen, bnguyen@example.edu, EMP014, ASSISTANT_PROFESSOR, M.Tech, Computer Science
+cwhite, Chloe, White, cwhite@example.edu, EMP015, PROFESSOR, Ph.D, English
+zli, Zhen, Li, zli@example.edu, EMP016, ASSISTANT_PROFESSOR, M.Sc, Chemistry
+ysingh, Yash, Singh, ysingh@example.edu, EMP017, ASSISTANT_PROFESSOR, M.Tech, Computer Science
+mrodriguez, Maria, Rodriguez, mrodriguez@example.edu, EMP018, ASSISTANT_PROFESSOR, M.Sc, Biology
+ktanaka, Ken, Tanaka, ktanaka@example.edu, EMP019, ASSOCIATE_PROFESSOR, Ph.D, Mechanical
+ahassan, Ahmed, Hassan, ahassan@example.edu, EMP020, ASSISTANT_PROFESSOR, M.Tech, Civil
